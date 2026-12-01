@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงานและโครงงาน | กนกนิภา ลาพัง Portfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>body{font-family:'Prompt',sans-serif}</style>
+</head>
+<body class="bg-purple-50 text-slate-700" data-page="projects.html">
+<div id="nav"></div>
+<main class="max-w-6xl mx-auto px-5 py-14">
+<h1 class="text-3xl font-semibold text-purple-900 mb-6">ผลงานและโครงงาน</h1>
+<div class="flex flex-wrap gap-2 mb-8">
+  <button class="filter-btn px-5 py-2 rounded-full bg-purple-300 text-white" data-f="all">ทั้งหมด</button>
+  <button class="filter-btn px-5 py-2 rounded-full bg-white text-purple-800" data-f="academic">วิชาการ</button>
+  <button class="filter-btn px-5 py-2 rounded-full bg-white text-purple-800" data-f="creative">กิจกรรม/สร้างสรรค์</button>
+</div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+  <article class="card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition" data-cat="academic" data-title="แอปจัดการเวลาอ่านหนังสือ" data-desc="โครงงานพัฒนาเว็บแอปช่วยวางตารางอ่านหนังสือและแจ้งเตือน ใช้ HTML, CSS, JavaScript ทดลองใช้กับเพื่อน 20 คน และเก็บผลความพึงพอใจ (ตัวอย่างข้อความ)" data-img="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1400&q=80">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project1.jpg (ใช้รูปเดียวกันกับ data-img ด้านบนสำหรับ Modal) -->
+    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=900&q=80" alt="แอปจัดการเวลาอ่านหนังสือ" class="aspect-video w-full object-cover">
+    <div class="p-5">
+      <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-700">วิชาการ</span>
+      <h3 class="font-semibold text-purple-800 mt-2">แอปจัดการเวลาอ่านหนังสือ</h3>
+      <button class="open mt-4 text-sm px-4 py-2 rounded-full bg-purple-100 hover:bg-purple-200 text-purple-800">ดูรายละเอียด</button>
+    </div>
+  </article>
+  <article class="card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition" data-cat="academic" data-title="โครงงานวิทยาศาสตร์น้ำสะอาด" data-desc="ออกแบบเครื่องกรองน้ำจากวัสดุธรรมชาติ เปรียบเทียบคุณภาพน้ำก่อนและหลังกรอง นำเสนอในงานวิทยาศาสตร์ของโรงเรียน (ตัวอย่างข้อความ)" data-img="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=1400&q=80">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project2.jpg (ใช้รูปเดียวกันกับ data-img ด้านบนสำหรับ Modal) -->
+    <img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?auto=format&fit=crop&w=900&q=80" alt="โครงงานวิทยาศาสตร์น้ำสะอาด" class="aspect-video w-full object-cover">
+    <div class="p-5">
+      <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-700">วิชาการ</span>
+      <h3 class="font-semibold text-purple-800 mt-2">โครงงานวิทยาศาสตร์น้ำสะอาด</h3>
+      <button class="open mt-4 text-sm px-4 py-2 rounded-full bg-purple-100 hover:bg-purple-200 text-purple-800">ดูรายละเอียด</button>
+    </div>
+  </article>
+  <article class="card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition" data-cat="creative" data-title="โครงการจิตอาสาพัฒนาชุมชน" data-desc="เป็นหัวหน้าทีมจัดกิจกรรมสอนหนังสือน้องและปรับปรุงพื้นที่ชุมชน ผู้เข้าร่วม 40 คน (ตัวอย่างข้อความ)" data-img="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=1400&q=80">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project3.jpg (ใช้รูปเดียวกันกับ data-img ด้านบนสำหรับ Modal) -->
+    <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=900&q=80" alt="โครงการจิตอาสาพัฒนาชุมชน" class="aspect-video w-full object-cover">
+    <div class="p-5">
+      <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-700">กิจกรรม/สร้างสรรค์</span>
+      <h3 class="font-semibold text-purple-800 mt-2">โครงการจิตอาสาพัฒนาชุมชน</h3>
+      <button class="open mt-4 text-sm px-4 py-2 rounded-full bg-purple-100 hover:bg-purple-200 text-purple-800">ดูรายละเอียด</button>
+    </div>
+  </article>
+  <article class="card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition" data-cat="academic" data-title="บทความวิจัยเรื่องการอ่าน" data-desc="ศึกษาพฤติกรรมการอ่านของนักเรียนมัธยมปลายและนำเสนอผลเป็นบทความสั้น (ตัวอย่างข้อความ)" data-img="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1400&q=80">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project4.jpg (ใช้รูปเดียวกันกับ data-img ด้านบนสำหรับ Modal) -->
+    <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=80" alt="บทความวิจัยเรื่องการอ่าน" class="aspect-video w-full object-cover">
+    <div class="p-5">
+      <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-700">วิชาการ</span>
+      <h3 class="font-semibold text-purple-800 mt-2">บทความวิจัยเรื่องการอ่าน</h3>
+      <button class="open mt-4 text-sm px-4 py-2 rounded-full bg-purple-100 hover:bg-purple-200 text-purple-800">ดูรายละเอียด</button>
+    </div>
+  </article>
+  <article class="card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition" data-cat="creative" data-title="สมุดบันทึกออกแบบกราฟิก" data-desc="รวมผลงานออกแบบโปสเตอร์และอินโฟกราฟิกสำหรับกิจกรรมโรงเรียน (ตัวอย่างข้อความ)" data-img="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=1400&q=80">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project5.jpg (ใช้รูปเดียวกันกับ data-img ด้านบนสำหรับ Modal) -->
+    <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0?auto=format&fit=crop&w=900&q=80" alt="สมุดบันทึกออกแบบกราฟิก" class="aspect-video w-full object-cover">
+    <div class="p-5">
+      <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-700">กิจกรรม/สร้างสรรค์</span>
+      <h3 class="font-semibold text-purple-800 mt-2">สมุดบันทึกออกแบบกราฟิก</h3>
+      <button class="open mt-4 text-sm px-4 py-2 rounded-full bg-purple-100 hover:bg-purple-200 text-purple-800">ดูรายละเอียด</button>
+    </div>
+  </article>
+  <article class="card bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-lg transition" data-cat="creative" data-title="ทีมจัดงานกีฬาสี" data-desc="ดูแลฝ่ายประชาสัมพันธ์และออกแบบสื่อของงานกีฬาสีประจำปี (ตัวอย่างข้อความ)" data-img="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1400&q=80">
+    <!-- เปลี่ยนเป็นรูปปกผลงาน: images/project6.jpg (ใช้รูปเดียวกันกับ data-img ด้านบนสำหรับ Modal) -->
+    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="ทีมจัดงานกีฬาสี" class="aspect-video w-full object-cover">
+    <div class="p-5">
+      <span class="text-xs px-3 py-1 rounded-full bg-pink-100 text-pink-700">กิจกรรม/สร้างสรรค์</span>
+      <h3 class="font-semibold text-purple-800 mt-2">ทีมจัดงานกีฬาสี</h3>
+      <button class="open mt-4 text-sm px-4 py-2 rounded-full bg-purple-100 hover:bg-purple-200 text-purple-800">ดูรายละเอียด</button>
+    </div>
+  </article>
+</div>
+</main>
+<div id="modal" class="hidden fixed inset-0 z-50 bg-purple-950/60 p-4 overflow-y-auto">
+  <div class="max-w-2xl mx-auto my-8 bg-white rounded-3xl overflow-hidden relative">
+    <button id="modal-close" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white/90 text-purple-800 text-xl" aria-label="ปิด">✕</button>
+    <img id="modal-img" src="" alt="" class="w-full aspect-video object-cover">
+    <div class="p-6"><h3 id="modal-title" class="text-xl font-semibold text-purple-900"></h3><p id="modal-desc" class="mt-3 leading-relaxed"></p></div>
+  </div>
+</div>
+<div id="footer"></div>
+<script src="site.js"></script>
+</body>
+</html>
